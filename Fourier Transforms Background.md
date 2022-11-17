@@ -7,6 +7,10 @@ The idealized Fourier transform is accomplished with the following integral:
 \int_{-\infty}^{\infty} f(x) e^{-i2 \Pi F x}
 ```
 
+```math
+\sum\limits_{n=0}^{N-1} x_n e^{(-2 \Pi i)/N nk}
+```
+
 However, in the real world we never have a perfect functional definition for complex sinusoid and thus must resort to analyzing a "Descrete" analysis as in analyzing descrete samples of data (similar to what audio data is represented as, a sampling of voltages from a sinusoidal analog signal.
 
 The general approach to a descrete analysis is to analyze all composite wave frequencies for each data point, resulting in a complexity of $O(n^2)$ which is neat from an educational purpose, but most real data sets contain massive amounts of data points (audio for example is commonly sampled at 44.1 kHz) and this kind of complexity isn't feasible for large calculations.
