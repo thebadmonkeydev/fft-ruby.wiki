@@ -8,7 +8,7 @@ The idealized Fourier transform is accomplished with the following integral:
 ```
 
 ```math
-\sum\limits_{n=0}^{N-1} x_n e^{(-2 \Pi i)/N nk}
+\sum\limits_{n=0}^{N-1} x_n e^{ \frac{-2 \Pi i}{N} n k}
 ```
 
 However, in the real world we never have a perfect functional definition for complex sinusoid and thus must resort to analyzing a "Descrete" analysis as in analyzing descrete samples of data (similar to what audio data is represented as, a sampling of voltages from a sinusoidal analog signal.
