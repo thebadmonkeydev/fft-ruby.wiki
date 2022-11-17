@@ -2,7 +2,7 @@
 A "Fourier Transform" is a method of analyzing a sinusoidal function to determine the underlying makeup of pure sine frequencies.  Each of these composite waves is combined with it's own amplitude and frequency to produce the complex sinusoid we're analyzing and a Fourier transform allows us to break the wave apart.
 
 ```math
-\int_{-\infty}^{\infty} f(x) e^{-i2\pifx}
+\int_{-\infty}^{\infty} f(x) e^{-i2\Pifx}
 ```
 
 ## Real World Applications
